@@ -1,11 +1,14 @@
-;;; markserv.el --- Realtime Markdown previews for Emacs.
+;;; markserv.el --- Realtime Markdown previews for Emacs -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2014-2016 Hrvoje Simic
+;; Copyright (C) 2026 superguaricho
 
 ;; Author: Hrvoje Simic <hrvoje@twobucks.co>
+;; Maintainer: superguaricho
 ;; Version: 1.0.0
+;; Package-Requires: ((emacs "24.4"))
 ;; Keywords: markdown, preview, live
-;; URL: https://github.com/shime/emacs-markserv
+;; URL: https://github.com/superguaricho/markserv
 
 ;;; Commentary:
 
